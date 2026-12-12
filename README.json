@@ -16,5 +16,11 @@
         "key": "shubham0",
         "expirydate": "15-06-2035",
         "Allowoffline": false
+    },
+    {
+        "device_id": "2b20a4e2364cac24",
+        "key": "drdoom",
+        "expirydate": "15-06-2035",
+        "Allowoffline": false
     }
 ]
